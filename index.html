@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منصة بيت النحو التعليمية — نسخة تجريبية</title>
+<meta name="description" content="منصة تعليمية عربية تجريبية: دروس النحو العربي للصف الثالث، اختبارات تفاعلية، ومتابعة تقدّم للطالب والمعلم.">
+<meta name="theme-color" content="#123a6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23123a6b'/%3E%3Ctext x='32' y='45' font-size='34' font-family='Arial' fill='%23f7c548' text-anchor='middle'%3E%D9%86%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#app">تخطَّ إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/" aria-label="منصة بيت النحو — الرئيسية">
+      <span class="brand-mark" aria-hidden="true">ن</span>
+      <span class="brand-text">
+        <strong>منصة بيت النحو</strong>
+        <small>تعلّم النحو خطوة بخطوة</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#/" data-nav="home">الرئيسية</a>
+      <a href="#/course/nahw3" data-nav="course">الدورة</a>
+      <a href="#/dashboard" data-nav="dashboard">لوحتي</a>
+      <a href="#/teacher" data-nav="teacher">لوحة المعلم</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="تبديل المظهر الفاتح والداكن">
+        <span aria-hidden="true">◐</span>
+      </button>
+      <a class="btn btn-primary btn-sm" href="#/login" id="loginBtn">دخول تجريبي</a>
+    </div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>منصة بيت النحو التعليمية</strong>
+      <p class="muted small">نسخة تجريبية للعرض: المحتوى تعليمي، وبيانات الطلاب في لوحة المعلم وهمية للتوضيح فقط.</p>
+    </div>
+    <div class="footer-meta">
+      <span class="chip">تطوير: أ/ أحمد ياسر فرحات</span>
+      <span class="muted small">© <span id="year">2026</span> — جميع الحقوق محفوظة</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
